@@ -1,0 +1,33 @@
+# Easy to use input file parser for BFI jobs!
+$ProjectName = "eccprec_test";
+$NumSims = 6;
+
+# Mass ratio 
+$q = 1;
+
+# Two ways to specify spins: 
+#   1. Spherical coordinates
+#   2. Cartesian coordinates
+# Default to spherical
+$SpinCoord = 1;
+
+# Spherical values - [Magnitude, Theta, Phi]
+$SpinSpherical1 = [0.4, 0.0, 3.14];
+$SpinSpherical2 = [-0.4, 0.0, 3.14];
+
+# Cartesian values - [x, y, z]
+$SpinCartesian1 = [0.0, 0.0, 0.0];
+$SpinCartesian2 = [0.0, 0.0, 0.0];
+
+# Target eccentricity
+$EccTarget = 0.1;
+
+# Two ways to specify simulation length: 
+#   1. NOrbits
+#   2. TMerger 
+# This will vary with different starting mean anomalies
+# but all simulations will be within an orbit of this length
+$LengthFlag = 1;
+$NOrbitsTarget = 18;
+$TMergerTarget = ;
+
